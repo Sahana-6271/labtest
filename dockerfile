@@ -1,4 +1,4 @@
-From python:3.11-slim
+FROM python:3.11-slim
 WORKDIR /app
-copy app.py
-CMD ["python","app.py"]
+COPY app.py .
+CMD ["python", "app.py"]
